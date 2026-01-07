@@ -1,0 +1,35 @@
+# Environment files
+.env
+app/config/config.php
+
+# Upload directories
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Vendor dependencies
+vendor/
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Temporary files
+tmp/
+temp/
+cache/
+
+# Sensitive data
+*.key
+*.pem
+*.sql
+!database/schema.sql
